@@ -1,0 +1,15 @@
+/build/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+__MACOSX/
+.env
+.env.*
+.qiskit/
+qiskit-ibm.json
+marrakesh_*_run*/
+readout_control_plan*/

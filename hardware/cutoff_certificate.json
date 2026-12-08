@@ -1,0 +1,19 @@
+{
+  "calibration_shots": 1500,
+  "witness_shots": 3000,
+  "readout_lower_bounds_used_by_null": [
+    0.0,
+    0.0
+  ],
+  "conditional_alpha": 0.04,
+  "readout_error_check_allowance": 0.01,
+  "conditional_classical_size_upper": 0.039975944990125974,
+  "combined_classical_size_upper": 0.049975944990125976,
+  "null_partitions": 512,
+  "ordering_threshold": 1.839920124039054,
+  "worst_raw_calibration_interval": [
+    0.0302734375,
+    0.03076171875
+  ],
+  "cutoff_sha256": "c0d3a1dbf19964a35d84edb8e4bac84a5030073120af50076ad9bd62ebd52ab3"
+}

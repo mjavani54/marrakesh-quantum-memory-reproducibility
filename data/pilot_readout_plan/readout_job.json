@@ -1,0 +1,76 @@
+{
+  "status": "submitted",
+  "created_utc": "2026-12-07T01:39:36.563789+00:00",
+  "backend": "ibm_marrakesh",
+  "physical_layout": {
+    "R": 0,
+    "S": 1,
+    "M": 2,
+    "O": 3
+  },
+  "plan": {
+    "shots_per_state": 5000,
+    "total_readout_shots": 30000,
+    "controls": [
+      {
+        "id": "calibration_0",
+        "readout": "calibration",
+        "prepared": "0",
+        "roles": [
+          "O"
+        ]
+      },
+      {
+        "id": "calibration_1",
+        "readout": "calibration",
+        "prepared": "1",
+        "roles": [
+          "O"
+        ]
+      },
+      {
+        "id": "witness_parity_00",
+        "readout": "witness_parity",
+        "prepared": "00",
+        "roles": [
+          "R",
+          "O"
+        ]
+      },
+      {
+        "id": "witness_parity_01",
+        "readout": "witness_parity",
+        "prepared": "01",
+        "roles": [
+          "R",
+          "O"
+        ]
+      },
+      {
+        "id": "witness_parity_10",
+        "readout": "witness_parity",
+        "prepared": "10",
+        "roles": [
+          "R",
+          "O"
+        ]
+      },
+      {
+        "id": "witness_parity_11",
+        "readout": "witness_parity",
+        "prepared": "11",
+        "roles": [
+          "R",
+          "O"
+        ]
+      }
+    ],
+    "layout_order": [
+      "R",
+      "S",
+      "M",
+      "O"
+    ]
+  },
+  "job_id": "dcb0smco36ts73d4umk0"
+}

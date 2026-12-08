@@ -1,0 +1,2 @@
+qiskit==2.6.3
+qiskit-ibm-runtime==0.52.1

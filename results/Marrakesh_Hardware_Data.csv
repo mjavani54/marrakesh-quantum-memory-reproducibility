@@ -1,0 +1,20 @@
+run,quantity,value,unit,lower_95,upper_95,numerator,denominator
+pilot,witness_passes,0.7546666666666667,proportion,,,2264,3000
+pilot,cutoff,0.6793333333333333,proportion,,,2038,3000
+pilot,bypass_outcome_one,0.005333333333333333,proportion,,,8,1500
+pilot,modeled_false_positive_upper,0.049869609194357324,proportion,,,,
+confirmation,witness_passes,0.75,proportion,,,2250,3000
+confirmation,cutoff,0.6873333333333334,proportion,,,2062,3000
+confirmation,bypass_outcome_one,0.0033333333333333335,proportion,,,5,1500
+confirmation,modeled_false_positive_upper,0.049975944990125976,proportion,,,,
+development,Original,0.56640625,pass_probability_difference,0.5180570777989137,0.6147554222010863,,
+development,Driven identity,0.57421875,pass_probability_difference,0.5258695777989137,0.6225679222010863,,
+development,Driven Z,-0.57666015625,pass_probability_difference,,,,
+development,Residual,-0.001220703125,pass_probability_difference,-0.03540873065314423,0.03296732440314423,,
+development,absolute_residual_upper,0.03540873065314423,pass_probability_difference,,,,
+confirmation_phase,Original,0.56640625,pass_probability_difference,0.5180570777989137,0.6147554222010863,,
+confirmation_phase,Driven identity,0.5654296875,pass_probability_difference,0.5170805152989137,0.6137788597010863,,
+confirmation_phase,Driven Z,-0.5634765625,pass_probability_difference,,,,
+confirmation_phase,Residual,0.0009765625,pass_probability_difference,-0.03321146502814423,0.03516459002814423,,
+confirmation_phase,absolute_residual_upper,0.03516459002814423,pass_probability_difference,,,,
+single_phase_intervention,one_sided_exact_randomization_p,2.3283064365386963e-10,probability,,,,

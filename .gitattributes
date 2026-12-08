@@ -1,0 +1,18 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+SHA256SUMS text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+
+# Preserve scientific record bytes for SHA-256 verification across checkouts.
+data/**/*.json -text
+data/**/*.qasm -text
+hardware/*.json -text
+*.csv -text
+*.zip binary
+*.qpy binary
+*.pdf binary
+*.png binary
